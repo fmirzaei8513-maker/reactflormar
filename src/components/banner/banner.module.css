@@ -1,0 +1,22 @@
+@media(max-width:922px){
+.bannerdiv{
+      width: 100%;
+      height: 350px;
+      /* margin: 10px auto; */
+    }
+    .bannerimg{
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+    }}
+    @media(min-width:922px){
+.bannerdiv{
+      width: 100%;
+      height: 570px;
+      /* margin: 10px auto; */
+    }
+    .bannerimg{
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }}

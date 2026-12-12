@@ -1,0 +1,101 @@
+ @media(max-width:922px){
+ .cardbig{
+      width: 100%;
+       height: 100px;
+      /* background-color: aqua; */
+      margin: 0px auto;
+    }
+    .cardbig h2{
+      padding: 20px 30px;
+      font-size: x-large;
+      font-weight: 200;
+      color: rgb(94, 6, 47);
+    }
+    .cardbigdiv{
+      width: 95%;
+      height: 250px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      /* background-color: aqua; */
+      margin: 0 auto;
+    }
+  .cardbigul{
+      width: 100%;
+      height: 220px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      gap: 20px;
+      padding: 5px 0;
+    }
+    .cardbigul li{
+      list-style: none;
+      width: 20%;
+      height: 200px;
+      font-size: 15px;
+       display: flex;
+      /* justify-content: space-between; */
+      align-items: center;
+      flex-flow: column nowrap;
+      /* border: 1px solid rgb(196, 22, 109); */
+      border-radius: 8px;
+    }
+     .cardbigul img{
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+       border-radius: 8px;
+    }
+
+  }
+ @media(min-width:922px){
+
+     .cardbig{
+      width: 100%;
+       height: 100px;
+      /* background-color: aqua; */
+      margin: 10px auto;
+    }
+    .cardbig h2{
+      padding: 40px 50px;
+      font-size: xx-large;
+      font-weight: 300;
+      color: rgb(94, 6, 47);
+    }
+    .cardbigdiv{
+      width: 95%;
+      height: 350px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      /* background-color: aqua; */
+      margin: 0 auto;
+    }
+  .cardbigul{
+      width: 100%;
+      height: 320px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      gap: 20px;
+      padding: 5px 0;
+    }
+    .cardbigul li{
+      list-style: none;
+      width: 20%;
+      height: 300px;
+      font-size: 15px;
+       display: flex;
+      /* justify-content: space-between; */
+      align-items: center;
+      flex-flow: column nowrap;
+      /* border: 1px solid rgb(196, 22, 109); */
+      border-radius: 8px;
+    }
+     .cardbigul img{
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+       border-radius: 8px;
+    }}

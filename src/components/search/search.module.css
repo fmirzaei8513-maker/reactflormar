@@ -1,0 +1,115 @@
+@media (max-width: 992px){
+
+.searchbig{
+      width: 100%;
+      height: 40px;
+      /* background-color: blueviolet; */
+      display: flex;
+      justify-content: space-around;
+    }
+    
+.menu {
+  position: relative;
+ 
+}
+
+.btn {
+  font-size: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu ul {
+  width: auto;
+  height: auto;
+  display: none;
+  position: absolute;
+  right: auto;
+  top: -5px;
+  background: white;
+  padding: 15px;
+  list-style: none;
+}
+
+.menu ul.active {
+  display: block;
+  background-color: rgb(37, 36, 36);
+  position: relative;
+  z-index: 99999;
+}
+
+.menu ul li {
+  padding: 10px;
+}
+
+.menu ul li a {
+  text-decoration: none;
+  color: bisque;
+}
+
+
+    .svg {
+      width: 20%;
+      height: 30px;
+      margin: 0 20px;
+    }
+    .svg img{
+      width: 100%;
+      height: auto;
+      /* margin: 0 20px; */
+      object-fit: cover;
+      /* padding: 0 20px; */
+    }
+    .mb3{
+      width: 70%;
+      height: 40px;
+      /* background-color: blue; */
+    }
+    .input{
+      width: 90%;
+      height: auto;
+      border-radius: 8px;
+      color: black;
+      border: 1px solid rgb(66, 62, 62);
+
+    }
+  }
+  @media (min-width: 992px){
+
+.searchbig{
+      width: 100%;
+      height: 50px;
+      /* background-color: blueviolet; */
+      display: flex;
+      justify-content: space-around;
+    }
+    .menu{
+     display: none !important;
+    }
+   
+    .svg {
+      width: 28%;
+      height: 50px;
+      
+    }
+    .svg img{
+      width: 70%;
+      height: auto;
+      /* margin: 0 50px; */
+      object-fit: cover;
+    }
+    .mb3{
+      width: 80%;
+      height: 50px;
+      /* background-color: blue; */
+    }
+    .input{
+      width: 80%;
+      height: 40px;
+      border-radius: 8px;
+      color: black;
+      border: 1px solid rgb(66, 62, 62);
+
+    }
+  }

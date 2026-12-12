@@ -1,0 +1,25 @@
+
+@media (max-width:922px){
+.navflormar{
+      display: none;
+      
+  }}
+@media (min-width:922px){
+
+    .navflormar{
+       width: 90%;
+      height: 64px;
+      background-color:white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto;
+      gap: 20px;
+    }
+    .navflormar li{
+      list-style: none;
+      
+    }
+    .navflormar a{
+      text-decoration: none;
+} }
